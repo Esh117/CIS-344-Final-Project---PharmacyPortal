@@ -1,0 +1,4 @@
+<?php $pageTitle='All Prescriptions'; include __DIR__.'/_header.php'; ?>
+<section class="panel"><h2>All Prescriptions</h2><?php if(isset($_GET['created'])): ?><p class="notice">Prescription created successfully. New prescription ID: <?= htmlspecialchars((string)$_GET['created'],ENT_QUOTES,'UTF-8') ?></p><?php endif; ?>
+<table><thead><tr><th>ID</th><th>Patient ID</th><th>Medication ID</th><th>Medication</th><th>Date</th><th>Instructions</th><th>Quantity</th><th>Refills</th></tr></thead><tbody><?php foreach(($prescriptions??[]) as $p): ?><tr><?php foreach(['prescriptionId','userId','medicationId','medicationName','prescribedDate','dosageInstructions','quantity','refillCount'] as $field): ?><td><?= htmlspecialchars((string)($p[$field]??''),ENT_QUOTES,'UTF-8') ?></td><?php endforeach; ?></tr><?php endforeach; ?></tbody></table><?php if(empty($prescriptions)): ?><p>No prescriptions found.</p><?php endif; ?></section>
+<?php include __DIR__.'/_footer.php'; ?>

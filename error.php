@@ -1,0 +1,1 @@
+<?php $pageTitle='Request Error'; include __DIR__.'/_header.php'; ?><section class="panel"><h2>Unable to Complete Request</h2><p class="notice error"><?= htmlspecialchars((string)($message??'An error occurred.'),ENT_QUOTES,'UTF-8') ?></p><p><a class="button" href="index.php">Return Home</a></p></section><?php include __DIR__.'/_footer.php'; ?>
