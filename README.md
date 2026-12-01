@@ -84,3 +84,29 @@ This is the EER Diagram from the database I created to reflect the relationships
 <img width="1549" height="867" alt="PHP5" src="https://github.com/user-attachments/assets/ed16bb6f-aa4c-4692-8c51-7196c29d279d" />
 
 In this image I used XAMPP to start the Apache and MySQL to import the database and the tables
+
+## Web Application:
+
+<img width="2552" height="1263" alt="Homepage" src="https://github.com/user-attachments/assets/1ad8f5c3-0b1b-4757-9e03-b828cd752579" />
+
+This shows the main page of the web application
+
+<img width="1652" height="686" alt="Perscription" src="https://github.com/user-attachments/assets/56ac1745-91b5-4ac1-b424-f5264da7335a" />
+
+This shows the section for the prescriptions
+
+<img width="1370" height="723" alt="Medication Inventory" src="https://github.com/user-attachments/assets/d90dbd37-5c08-4ff3-a30e-5e121bb81bdb" />
+
+This shows the medication that is in the current inventory
+
+<img width="1536" height="671" alt="Low Stock" src="https://github.com/user-attachments/assets/d2b10206-8256-438c-aadf-69e22c56025c" />
+
+This one shows the current low stock in terms of medication
+
+<img width="1681" height="859" alt="Adding User" src="https://github.com/user-attachments/assets/8245c1e7-bc2a-4160-9f5d-5b1f9c7ec48e" />
+
+Here in this section you can create a new user who can either be a patient or a pharmacist
+
+<img width="1390" height="743" alt="Sale Success" src="https://github.com/user-attachments/assets/1bc08a2b-4fc1-47c6-9653-720321073854" />
+
+And in this image you can see a test of a successful sale for a purchase in medicine
