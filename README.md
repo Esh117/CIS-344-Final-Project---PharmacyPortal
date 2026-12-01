@@ -70,13 +70,13 @@ The Inventory entity tracks available medication quantities and the last update 
 Primary keys uniquely identify records, while foreign keys maintain referential integrity between related tables. These relationships help ensure that the pharmacy database maintains consistent and organized information.
 
 ## EER Diagram Image:
-
-<img width="1827" height="940" alt="PHP1" src="https://github.com/user-attachments/assets/3b96bb11-3cf8-49ea-bc4e-edd10e32cd16" />
+<img width="1048" height="1025" alt="image" src="https://github.com/user-attachments/assets/9a6f0354-84c9-4bf5-ac7c-1c2cd0923efd" />
 
 This is the EER Diagram from the database I created to reflect the relationships
 
 ## myPHPAdmin:
 
+<img width="1827" height="940" alt="PHP1" src="https://github.com/user-attachments/assets/3b96bb11-3cf8-49ea-bc4e-edd10e32cd16" />
 <img width="1827" height="940" alt="PHP1" src="https://github.com/user-attachments/assets/fdca7387-2d27-46b3-a674-3bb2ec32fb70" />
 <img width="1487" height="795" alt="PHP2" src="https://github.com/user-attachments/assets/cced9da7-d0ea-48ef-8d52-ad863fe61afc" />
 <img width="1566" height="779" alt="PHP3" src="https://github.com/user-attachments/assets/69e61ac3-83ad-4613-ab34-2161585f9300" />
