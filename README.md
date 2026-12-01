@@ -52,3 +52,19 @@ The three demonstration medication unit prices are fictional classroom values. A
 - Process a sale through the transactional stored procedure.
 
 All user-supplied SQL values are passed through prepared statements. User-controlled output is escaped with `htmlspecialchars`. Detailed exceptions are written to the PHP error log rather than displayed to the browser.
+
+### Entity-Relationship Diagram (EER)
+
+The PharmacyPortal 2.0 database consists of five related entities: Users, Medications, Prescriptions, Inventory, and Sales.
+
+The Users entity stores patient and pharmacist information. Each user can be associated with multiple prescriptions, establishing a one-to-many relationship between Users and Prescriptions.
+
+The Medications entity stores medication names, dosages, manufacturers, and unit prices. A medication can be associated with multiple prescriptions. Medications also have an optional inventory record, with a unique medicationId ensuring that each medication has no more than one inventory record.
+
+The Prescriptions entity connects users with medications through foreign keys. It stores prescription dates, dosage instructions, quantities, and refill counts.
+
+The Sales entity records completed sales associated with prescriptions. One prescription can have multiple associated sales.
+
+The Inventory entity tracks available medication quantities and the last update time.
+
+Primary keys uniquely identify records, while foreign keys maintain referential integrity between related tables. These relationships help ensure that the pharmacy database maintains consistent and organized information.
