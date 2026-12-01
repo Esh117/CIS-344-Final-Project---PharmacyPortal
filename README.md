@@ -1,4 +1,3 @@
-
 # CIS 344 — Pharmacy Portal 2.0 Final Project
 
 In this project I will demonstrate the use of XAMPP, MySQL and PHP to create the application and the databases to display the information
@@ -79,5 +78,9 @@ This is the EER Diagram from the database I created to reflect the relationships
 ## myPHPAdmin:
 
 <img width="1827" height="940" alt="PHP1" src="https://github.com/user-attachments/assets/fdca7387-2d27-46b3-a674-3bb2ec32fb70" />
+<img width="1487" height="795" alt="PHP2" src="https://github.com/user-attachments/assets/cced9da7-d0ea-48ef-8d52-ad863fe61afc" />
+<img width="1566" height="779" alt="PHP3" src="https://github.com/user-attachments/assets/69e61ac3-83ad-4613-ab34-2161585f9300" />
+<img width="1551" height="807" alt="PHP4" src="https://github.com/user-attachments/assets/ca3e2030-a93b-4ac7-89cf-c8d8f1250e33" />
+<img width="1549" height="867" alt="PHP5" src="https://github.com/user-attachments/assets/ed16bb6f-aa4c-4692-8c51-7196c29d279d" />
 
 In this image I used XAMPP to start the Apache and MySQL to import the database and the tables
