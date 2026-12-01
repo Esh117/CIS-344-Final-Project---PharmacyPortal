@@ -68,3 +68,9 @@ The Sales entity records completed sales associated with prescriptions. One pres
 The Inventory entity tracks available medication quantities and the last update time.
 
 Primary keys uniquely identify records, while foreign keys maintain referential integrity between related tables. These relationships help ensure that the pharmacy database maintains consistent and organized information.
+
+## EER Diagram Image:
+
+<img width="1827" height="940" alt="PHP1" src="https://github.com/user-attachments/assets/3b96bb11-3cf8-49ea-bc4e-edd10e32cd16" />
+
+This is the EER Diagram from the database I created to reflect the relationships
