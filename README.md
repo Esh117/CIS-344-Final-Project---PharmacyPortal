@@ -1,3 +1,4 @@
+
 # CIS 344 — Pharmacy Portal 2.0 Final Project
 
 In this project I will demonstrate the use of XAMPP, MySQL and PHP to create the application and the databases to display the information
@@ -74,3 +75,9 @@ Primary keys uniquely identify records, while foreign keys maintain referential 
 <img width="1827" height="940" alt="PHP1" src="https://github.com/user-attachments/assets/3b96bb11-3cf8-49ea-bc4e-edd10e32cd16" />
 
 This is the EER Diagram from the database I created to reflect the relationships
+
+## myPHPAdmin:
+
+<img width="1827" height="940" alt="PHP1" src="https://github.com/user-attachments/assets/fdca7387-2d27-46b3-a674-3bb2ec32fb70" />
+
+In this image I used XAMPP to start the Apache and MySQL to import the database and the tables
